@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.cardview.widget.CardView
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:card_view="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_margin="30dp"
+    card_view:cardCornerRadius="15dp"
+    card_view:cardElevation="7dp"
+    card_view:cardBackgroundColor="#E6E6FA">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="20dp">
+
+        <TextView
+            android:id="@+id/tvNama"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Nama: "
+            android:textColor="@android:color/black"
+            android:textStyle="bold"
+            android:textSize="19sp"/>
+
+        <TextView
+            android:id="@+id/tvumurGender"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Umur: - Tahun\nJenis Kelamin: -"
+            android:textColor="@android:color/black"
+            android:textStyle="normal"
+            android:textSize="17sp"/>
+
+        <TextView
+            android:id="@+id/tvRiwayat"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Riwayat: "
+            android:textColor="@android:color/black"
+            android:textStyle="normal"
+            android:textSize="17sp"/>
+
+        <TextView
+            android:id="@+id/tvRuangan"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="No. Ruangan: "
+            android:textColor="#6A1B9A"
+            android:textStyle="normal|bold"
+            android:textSize="18sp"/>
+    </LinearLayout>
+
+</androidx.cardview.widget.CardView>

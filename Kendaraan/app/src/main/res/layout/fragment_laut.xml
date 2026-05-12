@@ -1,0 +1,212 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@drawable/bg_gradient_laut"
+    android:padding="16dp">
+
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content">
+
+        <TextView
+            android:id="@+id/tvJudulLaut"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:text="Kendaraan Laut"
+            android:textSize="45sp"
+            android:fontFamily="@font/cartoon_font2"
+            android:textColor="@color/white"
+            android:letterSpacing="0.05"
+            app:layout_constraintTop_toTopOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintEnd_toEndOf="parent"/>
+
+        <ImageView
+            android:id="@+id/ivKapalKartun"
+            android:layout_width="153dp"
+            android:layout_height="147dp"
+            android:layout_marginTop="16dp"
+            android:src="@drawable/ic_boat_cartoon"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toBottomOf="@id/tvJudulLaut" />
+
+        <ImageView
+            android:id="@+id/ivIkan1"
+            android:layout_width="251dp"
+            android:layout_height="118dp"
+            android:layout_marginTop="8dp"
+            android:rotation="25"
+            android:src="@drawable/ic_fish_cartoon"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintTop_toBottomOf="@id/tvJudulLaut" />
+
+        <ImageView
+            android:id="@+id/ivKepiting"
+            android:layout_width="89dp"
+            android:layout_height="80dp"
+            android:layout_marginEnd="4dp"
+            android:src="@drawable/ic_crab_cartoon"
+            app:layout_constraintBottom_toBottomOf="@id/ivKapalKartun"
+            app:layout_constraintEnd_toEndOf="parent" />
+
+        <TextView
+            android:id="@+id/tvBubbleLaut"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="12dp"
+            android:background="@drawable/bg_speech_bubble_laut"
+            android:fontFamily="@font/cartoon_font2"
+            android:padding="8dp"
+            android:text="Selamat Berlayar!"
+            android:textColor="@color/blue_800"
+            android:textSize="14sp"
+            app:layout_constraintBottom_toBottomOf="@id/ivKapalKartun"
+            app:layout_constraintStart_toEndOf="@id/ivKapalKartun" />
+
+        <androidx.cardview.widget.CardView
+            android:id="@+id/cardPerahu"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            app:cardCornerRadius="@dimen/corner_radius"
+            app:cardBackgroundColor="#FFC5E1A5"
+            app:cardElevation="4dp"
+            app:layout_constraintTop_toBottomOf="@id/ivKapalKartun"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintEnd_toEndOf="parent"
+            android:layout_marginTop="24dp">
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal"
+                android:padding="12dp">
+
+                <ImageView
+                    android:layout_width="80dp"
+                    android:layout_height="80dp"
+                    android:src="@drawable/ic_rowboat_cartoon"
+                    android:contentDescription="Perahu Dayung"/>
+                <TextView
+                    android:layout_marginStart="12dp"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:text="Perahu Dayung – Asyik didayung santai mengelilingi danau."
+                    android:textSize="16sp"
+                    android:fontFamily="@font/cartoon_font2"
+                    android:textColor="@color/black"/>
+            </LinearLayout>
+        </androidx.cardview.widget.CardView>
+
+        <androidx.cardview.widget.CardView
+            android:id="@+id/cardSelam"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            app:cardCornerRadius="@dimen/corner_radius"
+            app:cardBackgroundColor="#FFF8BBD0"
+            app:cardElevation="4dp"
+            app:layout_constraintTop_toBottomOf="@id/cardPerahu"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintEnd_toEndOf="parent"
+            android:layout_marginTop="16dp">
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal"
+                android:padding="12dp">
+
+                <ImageView
+                    android:layout_width="80dp"
+                    android:layout_height="80dp"
+                    android:src="@drawable/ic_submarine_cartoon"
+                    android:contentDescription="Kapal Selam"/>
+                <TextView
+                    android:layout_marginStart="12dp"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:text="Kapal Selam – Menyelam ke dasar laut, lihat terumbu karang!"
+                    android:textSize="16sp"
+                    android:fontFamily="@font/cartoon_font2"
+                    android:textColor="@color/black"/>
+            </LinearLayout>
+        </androidx.cardview.widget.CardView>
+
+        <androidx.cardview.widget.CardView
+            android:id="@+id/cardJetski"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            app:cardCornerRadius="@dimen/corner_radius"
+            app:cardBackgroundColor="#FFC5E1A5"
+            app:cardElevation="4dp"
+            app:layout_constraintTop_toBottomOf="@id/cardSelam"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintEnd_toEndOf="parent"
+            android:layout_marginTop="16dp">
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal"
+                android:padding="12dp">
+
+                <ImageView
+                    android:layout_width="80dp"
+                    android:layout_height="80dp"
+                    android:src="@drawable/ic_jetski_cartoon"
+                    android:contentDescription="Jet Ski"/>
+                <TextView
+                    android:layout_marginStart="12dp"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:text="Jet Ski – Ngebut di permukaan air, serasa melayang!"
+                    android:textSize="16sp"
+                    android:fontFamily="@font/cartoon_font2"
+                    android:textColor="@color/black"/>
+            </LinearLayout>
+        </androidx.cardview.widget.CardView>
+
+        <androidx.cardview.widget.CardView
+            android:id="@+id/cardYacht"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            app:cardCornerRadius="@dimen/corner_radius"
+            app:cardBackgroundColor="#FFF8BBD0"
+            app:cardElevation="4dp"
+            app:layout_constraintTop_toBottomOf="@id/cardJetski"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintEnd_toEndOf="parent"
+            android:layout_marginTop="16dp"
+            android:layout_marginBottom="24dp">
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal"
+                android:padding="12dp">
+
+                <ImageView
+                    android:layout_width="80dp"
+                    android:layout_height="80dp"
+                    android:src="@drawable/ic_yacht_cartoon"
+                    android:contentDescription="Kapal Pesiar"/>
+                <TextView
+                    android:layout_marginStart="12dp"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:text="Kapal Pesiar – Mewah dan nyaman, keliling laut luas!"
+                    android:textSize="16sp"
+                    android:fontFamily="@font/cartoon_font2"
+                    android:textColor="@color/black"/>
+            </LinearLayout>
+        </androidx.cardview.widget.CardView>
+
+    </androidx.constraintlayout.widget.ConstraintLayout>
+</ScrollView>

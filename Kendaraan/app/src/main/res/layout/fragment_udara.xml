@@ -1,0 +1,253 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:background="@drawable/bg_gradient_udara"
+    android:padding="16dp">
+
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content">
+
+        <TextView
+            android:id="@+id/tvJudulUdara"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:text="Kendaraan Udara"
+            android:textSize="39sp"
+            android:fontFamily="@font/cartoon_font3"
+            android:textColor="@color/black"
+            android:letterSpacing="0.05"
+            app:layout_constraintTop_toTopOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintEnd_toEndOf="parent"/>
+
+        <ImageView
+            android:id="@+id/ivPesawatKartun"
+            android:layout_width="177dp"
+            android:layout_height="184dp"
+            android:layout_marginStart="220dp"
+            android:layout_marginTop="12dp"
+            android:src="@drawable/ic_airplane_cartoon"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toBottomOf="@id/tvJudulUdara" />
+
+        <ImageView
+            android:id="@+id/ivAwan1"
+            android:layout_width="222dp"
+            android:layout_height="49dp"
+            android:layout_marginTop="12dp"
+            android:layout_marginEnd="156dp"
+            android:src="@drawable/ic_cloud_cartoon"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintTop_toBottomOf="@id/tvJudulUdara" />
+
+        <ImageView
+            android:id="@+id/ivBurung"
+            android:layout_width="213dp"
+            android:layout_height="90dp"
+            android:layout_marginTop="60dp"
+            android:layout_marginEnd="156dp"
+            android:rotation="-15"
+            android:src="@drawable/ic_bird_cartoon"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintTop_toBottomOf="@id/ivAwan1" />
+
+        <androidx.cardview.widget.CardView
+            android:id="@+id/cardPesawatJet"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            app:cardCornerRadius="@dimen/corner_radius"
+            app:cardBackgroundColor="#FFB2EBF2"
+            app:cardElevation="4dp"
+            app:layout_constraintTop_toBottomOf="@id/ivPesawatKartun"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintEnd_toEndOf="parent"
+            android:layout_marginTop="24dp">
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal"
+                android:padding="12dp">
+
+                <ImageView
+                    android:layout_width="80dp"
+                    android:layout_height="80dp"
+                    android:contentDescription="Pesawat Jet"
+                    android:src="@drawable/ic_jet_cartoon" />
+
+                <TextView
+                    android:layout_marginStart="12dp"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:text="Pesawat Jet – Melesat cepat di angkasa!"
+                    android:textSize="16sp"
+                    android:fontFamily="@font/cartoon_font3"
+                    android:textColor="@color/black"/>
+
+            </LinearLayout>
+        </androidx.cardview.widget.CardView>
+
+        <androidx.cardview.widget.CardView
+            android:id="@+id/cardBalon"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            app:cardCornerRadius="@dimen/corner_radius"
+            app:cardBackgroundColor="#FFD1C4E9"
+            app:cardElevation="4dp"
+            app:layout_constraintTop_toBottomOf="@id/cardPesawatJet"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintEnd_toEndOf="parent"
+            android:layout_marginTop="16dp">
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal"
+                android:padding="12dp">
+
+                <TextView
+                    android:layout_marginStart="12dp"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:text="Balon Panas – Menikmati pemandangan sambil melayang!"
+                    android:textSize="16sp"
+                    android:fontFamily="@font/cartoon_font3"
+                    android:textColor="@color/black"/>
+
+                <ImageView
+                    android:layout_width="80dp"
+                    android:layout_height="80dp"
+                    android:contentDescription="Balon Udara"
+                    android:src="@drawable/ic_hotairballoon_cartoon" />
+            </LinearLayout>
+        </androidx.cardview.widget.CardView>
+
+        <androidx.cardview.widget.CardView
+            android:id="@+id/cardHeli"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            app:cardCornerRadius="@dimen/corner_radius"
+            app:cardBackgroundColor="#FFFFF59D"
+            app:cardElevation="4dp"
+            app:layout_constraintTop_toBottomOf="@id/cardBalon"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintEnd_toEndOf="parent"
+            android:layout_marginTop="16dp">
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal"
+                android:padding="12dp">
+
+                <ImageView
+                    android:layout_width="80dp"
+                    android:layout_height="80dp"
+                    android:src="@drawable/ic_helicopter_cartoon"
+                    android:contentDescription="Helikopter"/>
+                <TextView
+                    android:layout_marginStart="12dp"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:text="Helikopter – Terābang di tempat, keren buat misi penyelamatan!"
+                    android:textSize="16sp"
+                    android:fontFamily="@font/cartoon_font3"
+                    android:textColor="@color/black"/>
+            </LinearLayout>
+        </androidx.cardview.widget.CardView>
+
+        <androidx.cardview.widget.CardView
+            android:id="@+id/cardParasut"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            app:cardCornerRadius="@dimen/corner_radius"
+            app:cardBackgroundColor="#FFD1C4E9"
+            app:cardElevation="4dp"
+            app:layout_constraintTop_toBottomOf="@id/cardHeli"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintEnd_toEndOf="parent"
+            android:layout_marginTop="16dp">
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal"
+                android:padding="12dp">
+
+                <TextView
+                    android:layout_marginStart="12dp"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:text="Parasut – Melompat dari pesawat, nikmati angin bebas!"
+                    android:textSize="16sp"
+                    android:fontFamily="@font/cartoon_font3"
+                    android:textColor="@color/black"/>
+
+                <ImageView
+                    android:layout_width="80dp"
+                    android:layout_height="80dp"
+                    android:contentDescription="Parasut"
+                    android:src="@drawable/ic_parachute_cartoon" />
+            </LinearLayout>
+        </androidx.cardview.widget.CardView>
+
+        <androidx.cardview.widget.CardView
+            android:id="@+id/cardDrone"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            app:cardCornerRadius="@dimen/corner_radius"
+            app:cardBackgroundColor="#FFB2EBF2"
+            app:cardElevation="4dp"
+            app:layout_constraintTop_toBottomOf="@id/cardParasut"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintEnd_toEndOf="parent"
+            android:layout_marginTop="16dp"
+            android:layout_marginBottom="24dp">
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal"
+                android:padding="12dp">
+
+                <ImageView
+                    android:layout_width="80dp"
+                    android:layout_height="80dp"
+                    android:src="@drawable/ic_drone_cartoon"
+                    android:contentDescription="Drone"/>
+                <TextView
+                    android:layout_marginStart="12dp"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:text="Drone – Terbang otomatis, asyik untuk foto–foto udara!"
+                    android:textSize="16sp"
+                    android:fontFamily="@font/cartoon_font3"
+                    android:textColor="@color/black"/>
+            </LinearLayout>
+        </androidx.cardview.widget.CardView>
+
+        <TextView
+            android:id="@+id/tvBubbleUdara"
+            android:layout_width="176dp"
+            android:layout_height="45dp"
+            android:background="@drawable/bg_speech_bubble_udara"
+            android:fontFamily="@font/cartoon_font3"
+            android:padding="8dp"
+            android:text="Ayo Terbang Tinggi!"
+            android:textColor="@color/blue_800"
+            android:textSize="14sp"
+            tools:layout_editor_absoluteX="26dp"
+            tools:layout_editor_absoluteY="121dp"
+            tools:ignore="MissingConstraints" />
+
+    </androidx.constraintlayout.widget.ConstraintLayout>
+</ScrollView>

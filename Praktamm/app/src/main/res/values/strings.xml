@@ -1,0 +1,8 @@
+<resources>
+    <string name="app_name">Praktamm</string>
+    <string name="name">Oryza Surya Hapsari</string>
+    <string name="student_id">2317051107</string>
+    <string name="grade">D</string>
+    <string name="button_text">click me</string>
+    <string name="image_desc">meme kucing serba salah</string>
+</resources>

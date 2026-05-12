@@ -1,0 +1,6 @@
+<resources>
+    <string-array name="tab_titles">
+        <item>TAB TEXT 1</item>
+        <item>TAB TEXT 2</item>
+    </string-array>
+</resources>
